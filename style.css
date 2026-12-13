@@ -1,0 +1,159 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+body{
+    background-color: rgb(196, 196, 155);
+    color: #121212;
+    display: flex;
+    justify-self: center;
+    padding: 40px 15px;
+}
+#header-title{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-direction: row;
+    margin-bottom: 15px;
+}
+.logo-img{
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+    mix-blend-mode: multiply;
+}
+#header-title h1{
+    margin: 0;
+    font-size: 1.8rem;
+}
+#total-box{
+    background-color: #b6c18b;
+    color: #121212;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 1.2rem;
+    margin-bottom: 25px;
+    
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 25px;
+}
+#header-title , #total-box , #product-form{
+    flex-direction: column;
+}
+input , select , button{
+    padding: 15px;
+    border-radius: 10px;
+    border: 1px solid #cbd5e1;
+    font-size: 1rem;
+}
+button{
+    background-color:#0a047c;
+    color: white;
+    border: none;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+button:hover{
+    background-color: #1d4ed8;
+}
+ul{
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap:10px
+}
+#container {
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow:0 8px 24px #454543;
+  border :2px solid #7c7a04;
+}
+/* قائمة المصاريف */
+#product-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 12px; /* مسافة بين كل صندوق مصروف والذي يليه */
+}
+
+/* الصندوق الأبيض لكل عنصر مضاف */
+.expense-item {
+  display: flex;
+  justify-content: space-between; /* الاسم والفئة يمين، والمبلغ وزر الحذف يسار */
+  align-items: center;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  padding: 14px 16px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+/* جهة الاسم والفئة (على اليمين في RTL) */
+.expense-info {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  text-align: right;
+}
+
+.expense-info strong {
+  font-size: 1rem;
+  color: #121212;
+}
+
+.expense-info small {
+  font-size: 0.8rem;
+  color: #64748b;
+}
+.expense-left {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* جهة المبلغ وزر الحذف (على اليسار في RTL) */
+.expense-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.expense-amount {
+  font-weight: bold;
+  font-size: 0.95rem;
+  color: #121212;
+}
+
+/* تصغير زر الحذف */
+.delete-btn {
+  background-color: #ef4444;
+  color: #ffffff;
+  border: none;
+  border-radius: 6px;
+  padding: 5px 10px; /* حجم صغير ومرتب */
+  font-size: 0.78rem; /* خط صغير */
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.delete-btn:hover {
+  background-color: #dc2626;
+}

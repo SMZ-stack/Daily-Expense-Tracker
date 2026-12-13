@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>حساب المصاريف اليومية </title>
+    <link rel="icon" type="icon-img" href="حساب المصاريف.png">
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="container">
+    <header>
+        <div id="header-title">
+            <h1>حساب المصاريف اليومية </h1>
+            <img src="حساب المصاريف.png" alt="ايقونة حساب المصاريف" class="logo-img" >
+            
+        </div>
+    </header>
+    <div id="total-box">
+        <span>اجمالي المصاريف:</span>
+        <strong id="total-amount"> 0.0 </strong>
+        <span> دينار </span>
+    </div>
+    <form id="product-form">
+        <input type="text" id="product-name" placeholder="اسم الصروف (مثال : قهوة)  " required >
+        <input type="number" id="product-price" placeholder="المبلغ" step="0.01"  min="0.01" required >
+        <select id="product-type">
+            <option value="طعام او شراب " > طعام او شراب </option>
+            <option value="مواصلات">مواصلات</option>
+            <option value="فواتير">فواتير</option>
+            <option value="اخرى">اخرى</option>
+        </select>
+
+        <button type="submit">اضافة المصروف</button>
+    </form>
+
+    <ul id="product-list"></ul>
+</div>
+    <script src="script.js"></script>
+    
+</body>
+</html>
